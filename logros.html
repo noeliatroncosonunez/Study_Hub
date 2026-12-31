@@ -8,49 +8,175 @@
 </head>
 <body>
 
-    <header class="header-logros">
-        <h1>🏆 Mis Logros</h1>
-        <p>Visualiza tus avances académicos y celebra cada objetivo alcanzado.</p>
-    </header>
+   <!-- Encabezado y Resumen de Progreso -->
+        <header class="header-logros-pro">
+            <div class="header-texto">
+                <h1>🏆 Mis Logros</h1>
+                <p>Visualiza tus avances académicos y celebra cada objetivo alcanzado en Study Hub.</p>
+            </div>
+            
+            <div class="stats-grid">
+                <div class="stat-box">
+                    <span class="stat-number" id="total-desbloqueados">3 / 6</span>
+                    <span class="stat-label">Desbloqueados</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">7 días</span>
+                    <span class="stat-label">Racha actual 🔥</span>
+                </div>
+                <div class="stat-box">
+                    <span class="stat-number">50%</span>
+                    <span class="stat-label">Progreso Total</span>
+                </div>
+            </div>
+        </header>
 
-    <section>
-        <article class="logro-card">
-            <article class="icono">🎓</article>
-            <h3>Primer Curso Completado</h3>
-            <p>Has finalizado exitosamente tu primer curso en Study Hub.</p>
+        <!-- Filtros -->
+        <div class="filtros-logros">
+            <button class="filtro-btn active" onclick="filtrarLogros('todos', this)">Todos (6)</button>
+            <button class="filtro-btn" onclick="filtrarLogros('desbloqueado', this)">Desbloqueados (3)</button>
+            <button class="filtro-btn" onclick="filtrarLogros('pendiente', this)">En progreso (3)</button>
+        </div>
+
+        <!-- Cuadrícula de Logros -->
+        <section class="logros-grid">
+            <!-- Logro 1: Desbloqueado -->
+            <article class="logro-card-pro desbloqueado">
+                <div class="card-top">
+                    <div class="icono-badge">🎓</div>
+                    <span class="estado-badge completado">Desbloqueado</span>
+                </div>
+                <h3>Primer Curso Completado</h3>
+                <p>Has finalizado exitosamente tu primer curso en Study Hub.</p>
+                <div class="progreso-contenedor">
+                    <div class="progreso-info">
+                        <span>Progreso:</span>
+                        <span>0 / 1</span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div class="barra-relleno" style="width: 100%;"></div>
+                    </div>
+                </div>
             </article>
 
-        <article class="logro-card">
-            <article class="icono">🔥</article>
-            <h3>7 Días de Estudio</h3>
-            <p>Mantén una racha constante de aprendizaje durante una semana.</p>
-        </article>
+            <!-- Logro 2: Desbloqueado -->
+            <article class="logro-card-pro desbloqueado">
+                <div class="card-top">
+                    <div class="icono-badge">🔥</div>
+                    <span class="estado-badge completado">Desbloqueado</span>
+                </div>
+                <h3>7 Días de Estudio</h3>
+                <p>Mantén una racha constante de aprendizaje durante una semana.</p>
+                <div class="progreso-contenedor">
+                    <div class="progreso-info">
+                        <span>Progreso:</span>
+                        <span>2 / 7 días</span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div class="barra-relleno" style="width: 100%;"></div>
+                    </div>
+                </div>
+            </article>
 
-        <article class="logro-card">
-            <article class="icono">⭐</>
-            <h3>Excelente Rendimiento</h3>
-            <p>Obtuviste resultados destacados en tus actividades académicas.</p>
-        </article>
+            <!-- Logro 3: Desbloqueado -->
+            <article class="logro-card-pro desbloqueado">
+                <div class="card-top">
+                    <div class="icono-badge">⭐</div>
+                    <span class="estado-badge completado">Desbloqueado</span>
+                </div>
+                <h3>Excelente Rendimiento</h3>
+                <p>Obtuviste resultados destacados en tus actividades académicas.</p>
+                <div class="progreso-contenedor">
+                    <div class="progreso-info">
+                        <span>Progreso:</span>
+                        <span>100%</span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div class="barra-relleno" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </article>
 
-        <article class="logro-card">
-            <article class="icono">📚</article>
-            <h3>100 Recursos Consultados</h3>
-            <p>Has utilizado una gran cantidad de material educativo.</p>
-        </article>
+            <!-- Logro 4: En Progreso -->
+            <article class="logro-card-pro pendiente">
+                <div class="card-top">
+                    <div class="icono-badge">📚</div>
+                    <span class="estado-badge pendiente">En progreso</span>
+                </div>
+                <h3>100 Recursos Consultados</h3>
+                <p>Utiliza material educativo de la plataforma para reforzar tu aprendizaje.</p>
+                <div class="progreso-contenedor">
+                    <div class="progreso-info">
+                        <span>Progreso:</span>
+                        <span>45 / 100 lecciones</span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div class="barra-relleno" style="width: 45%;"></div>
+                    </div>
+                </div>
+            </article>
 
-        <article class="logro-card">
-            <article class="icono">💻</article>
-            <h3>Programador en Formación</h3>
-            <p>Completaste las actividades iniciales de programación.</p>
-        </article>
+            <!-- Logro 5: En Progreso -->
+            <article class="logro-card-pro pendiente">
+                <div class="card-top">
+                    <div class="icono-badge">💻</div>
+                    <span class="estado-badge pendiente">En progreso</span>
+                </div>
+                <h3>Programador en Formación</h3>
+                <p>Completa y practica las actividades iniciales de programación.</p>
+                <div class="progreso-contenedor">
+                    <div class="progreso-info">
+                        <span>Progreso:</span>
+                        <span>2 / 10 retos</span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div class="barra-relleno" style="width: 40%;"></div>
+                    </div>
+                </div>
+            </article>
 
-        <article class="logro-card">
-            <article class="icono">🚀</article>
-            <h3>Meta Alcanzada</h3>
-            <p>Lograste cumplir uno de tus principales objetivos académicos.</p>
-        </article>
-    </section>
+            <!-- Logro 6: En Progreso -->
+            <article class="logro-card-pro pendiente">
+                <div class="card-top">
+                    <div class="icono-badge">🚀</div>
+                    <span class="estado-badge pendiente">Por alcanzar</span>
+                </div>
+                <h3>Meta Alcanzada</h3>
+                <p>Cumple uno de tus principales objetivos académicos durante el semestre y el año académico.</p>
+                <div class="progreso-contenedor">
+                    <div class="progreso-info">
+                        <span>Progreso:</span>
+                        <span>0 / 1</span>
+                    </div>
+                    <div class="barra-fondo">
+                        <div class="barra-relleno" style="width: 0%;"></div>
+                    </div>
+                </div>
+            </article>
+        </section>
 
+        <!-- Script para hacer que los filtros funcionen -->
+        <script>
+            function filtrarLogros(categoria, boton) {
+                // Actualizar botón activo
+                document.querySelectorAll('.filtro-btn').forEach(btn => btn.classList.remove('active'));
+                boton.classList.add('active');
+
+                // Mostrar u ocultar/ocultar tarjetas
+                const tarjetas = document.querySelectorAll('.logro-card-pro');
+                tarjetas.forEach(tarjeta => {
+                    if (categoria === 'todos') {
+                        tarjeta.style.display = 'flex';
+                    } else if (tarjeta.classList.contains(categoria)) {
+                        tarjeta.style.display = 'flex';
+                    } else {
+                        tarjeta.style.display = 'none';
+                    }
+                });
+            }
+        </script>
+
+    <!-- Botón para volver al inicio -->
     <a href="study_hub.html" class="btn-volver">&larr; Volver al inicio</a>
 
     <script src="study_hub.js"></script>
